@@ -19,5 +19,5 @@ print(divisione(10, 5))
 
 def potenza(a, b):
     risultato = a ** b
-    print("Il risultato e: " + risultato)
+    print(f"Il risultato e: {risultato}")
     return risultato
