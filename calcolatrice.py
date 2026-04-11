@@ -1,4 +1,3 @@
- 
 def somma(a, b):
     return a + b
 
@@ -17,3 +16,8 @@ print(somma(10, 5))
 print(sottrazione(10, 5))
 print(moltiplicazione(10, 5))
 print(divisione(10, 5))
+
+def potenza(a, b):
+    risultato = a ** b
+    print("Il risultato e: " + risultato)
+    return risultato
